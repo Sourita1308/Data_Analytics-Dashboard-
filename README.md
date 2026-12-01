@@ -26,16 +26,61 @@
 
 ## 🎓 Certification & Programme Details
 
-| Field | Details |
-| :--- | :--- |
-| **Participant** | **Ms. Sourita Banerjee** |
-| **Programme Name** | Entrepreneurship-Cum-Skill Development Programme (E-SDP) — **Data Analytics** |
-| **Certificate No.** | `69052/E-SDP/2025-26/13` |
-| **Training Duration** | **15/01/2026 to 26/02/2026** *(6 Weeks / 43 Days)* |
-| **Certificate Issue Date** | **09-03-2026** |
-| **Issuing Authority** | Office of Development Commissioner, Ministry of MSME, Govt. of India — **MSME-TC (CTTC, Bhubaneswar)** |
-| **Training Venue** | Dr. B.C. Roy Engineering College, Durgapur (Management House, Jemua Road, Fuljhore, Durgapur-713206) |
-| **Credential Document** | [📄 CTTC - DA (1).pdf](Certificate/CTTC%20-%20DA%20(1).pdf) |
+<table>
+  <tr>
+    <td width="56%" valign="top">
+      <table>
+        <thead>
+          <tr>
+            <th align="left">Field</th>
+            <th align="left">Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Participant</strong></td>
+            <td><strong>Ms. Sourita Banerjee</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Programme Name</strong></td>
+            <td>Entrepreneurship-Cum-Skill Development Programme (E-SDP) — <strong>Data Analytics</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Certificate No.</strong></td>
+            <td><code>69052/E-SDP/2025-26/13</code></td>
+          </tr>
+          <tr>
+            <td><strong>Training Duration</strong></td>
+            <td><strong>15/01/2026 to 26/02/2026</strong> <em>(6 Weeks / 43 Days)</em></td>
+          </tr>
+          <tr>
+            <td><strong>Issue Date</strong></td>
+            <td><strong>09-03-2026</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Issuing Authority</strong></td>
+            <td>Office of Development Commissioner, Ministry of MSME, Govt. of India — <strong>MSME-TC (CTTC, Bhubaneswar)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Training Venue</strong></td>
+            <td>Dr. B.C. Roy Engineering College, Durgapur (Management House, Jemua Road, Fuljhore, Durgapur-713206)</td>
+          </tr>
+          <tr>
+            <td><strong>Credential PDF</strong></td>
+            <td><a href="Certificate/CTTC%20-%20DA%20(1).pdf">📄 Open Official Certificate (PDF)</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </td>
+    <td width="44%" align="center" valign="middle">
+      <a href="Certificate/CTTC%20-%20DA%20(1).pdf" title="Click to open full-resolution Certificate PDF">
+        <img src="Certificate/certificate-preview.jpg" alt="MSME-TC CTTC Bhubaneswar E-SDP Data Analytics Certificate Preview (No. 69052/E-SDP/2025-26/13)" width="340" />
+      </a>
+      <br />
+      <sub><b>Verified Certificate Preview</b> • <a href="Certificate/CTTC%20-%20DA%20(1).pdf">Click image to open full PDF</a></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -150,7 +195,8 @@ flowchart LR
 ```text
 DA_Course_CTTC/
 ├── Certificate/
-│   └── CTTC - DA (1).pdf               # Official MSME-CTTC E-SDP Certificate (No. 69052/E-SDP/2025-26/13)
+│   ├── CTTC - DA (1).pdf               # Official MSME-CTTC E-SDP Certificate (No. 69052/E-SDP/2025-26/13)
+│   └── certificate-preview.jpg         # Rendered certificate preview image displayed in README.md
 ├── Python DA/
 │   └── abc.ipynb                       # 384-cell Python, EDA & Machine Learning notebook
 ├── Book1.twb                           # Tableau AI Jobs & Salary KPI dashboard
